@@ -9,16 +9,17 @@ Interested in Contributing to open-source projects<br>
   <img src="https://skillicons.dev/icons?i=java,c,python,flask,git,github,javascript,nodejs,express,react,html,css,mongodb,sqlite,postman,linux,bash,aws,arduino,vscode,tensorflow,opencv" />
 </p>
 
-<!--# 📊 GitHub Stats:
-Currently Dead :(
+# GitHub Stats
+<!--Currently Dead :( -->
 ![](https://github-readme-stats.vercel.app/api?username=chevy-67&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=chevy-67&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=chevy-67&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-### 🔝 Top Contributed Repo
+<!--### Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=chevy-67&limit=5&theme=dark&combine_all_yearly_contributions=true)
 [![](https://visitcount.itsvg.in/api?id=chevy-67&icon=0&color=0)](https://visitcount.itsvg.in)
 -->
+
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=chevy-67&label=Profile%20views&color=0e75b6&style=flat" alt="Visit count" /> </p>
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
